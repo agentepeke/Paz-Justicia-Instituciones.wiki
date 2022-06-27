@@ -1,9 +1,9 @@
 # Welcome to the Paz-Justicia-Instituciones wiki!
-## CONTENIDO 
+## CONTENTS 
 In the following, an information page was proposed based on the Sustainable Development Agenda of the UN (United Nations Organization). This goal was achieved with the Visual Studio Code IDE and the CSS and HTML frameworks used. The objective was to create a means of communication that helps spread the information of these objectives, as well as being attractive to the eye. Which is separated by the main section where there is an explanation of what this objective is and the goals in which some cases in Guatemala are mentioned, which the implementation of this would be ideal. There is also the section of the institutions that would be helpful in contributing to the realization of this. Despite the short time that we had, it was possible to make this page, and because of the way we work, it was virtually since in these times of pandemic that we live, but it was not an impediment since thanks to git-hub where we uploaded our code in the repository, the applications with which we could have these calls and the sources of information that exist.
 <br>
 <br>
-## Herramientas
+## FOOLS
 This section will explain what the above mentioned is for
 *  HTML:It is the language with which the content of web pages is defined. Basically it is a set of tags used to define the text and other elements that make up a web page, such as images, lists, videos, etc. It was created initially with informative purposes of information with text and some images. It is an element markup language for the creation of hypertext documents, very easy to learn, which allows anyone, even if they have not programmed in life, to face the task of creating a website. HTML is easy and soon we will be able to master the language. Later, professional results will be achieved thanks to our design skills and our artistic streak, as well as the incorporation of other languages ​​to define the format with which the websites must be presented. This helped us to create all our paragraphs, titles, articles, divs, blocks, images, the main, and the pages where our information was implemented and what we would place in this section, since it was partly our body and our material Because without it we wouldn't have anything to work with.
 <br> <br>
